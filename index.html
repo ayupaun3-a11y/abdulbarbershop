@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AbdulBarberShop | Premium Grooming Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Menggunakan font slab serif & sans-serif tebal untuk kesan maskulin -->
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <!-- SIDEBAR NAVIGATION (Berbeda dengan model atas yang horizontal) -->
+    <aside class="sidebar-nav">
+        <div class="brand-logo">
+            <h2>ABDUL</h2>
+            <span>BARBER<span>SHOP</span></span>
+        </div>
+        <nav class="menu-container">
+            <a href="#hero" class="menu-item active">Welcome</a>
+            <a href="#menu-harga" class="menu-item">Grooming Menu</a>
+            <a href="#produk-pomade" class="menu-item">Store</a>
+            <a href="#reservasi" class="menu-item">Book Chair</a>
+        </nav>
+        <div class="sidebar-footer">
+            <p>Est. 2026</p>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="main-wrapper">
+
+        <!-- HERO INTRO SECTION -->
+        <section id="hero" class="barber-hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-inner-content">
+                <span class="sub-headline">// TRADITIONAL GROOMING FOR MODERN GENTLEMEN</span>
+                <h1 class="main-headline">SHARP LOOKS.<br>HONEST SERVICE.</h1>
+                <p class="hero-lead">Bukan sekadar potong rambut. AbdulBarberShop memberikan pengalaman ketajaman gaya dan perawatan premium yang presisi untuk pria sejati.</p>
+                <a href="#reservasi" class="cta-button-brown">Amankan Kursi Anda</a>
+            </div>
+        </section>
+
+        <!-- MENU HARGA LAYANAN (Layout Berbeda: Model List Minimalis) -->
+        <section id="menu-harga" class="services-list-section">
+            <div class="block-title">
+                <h2>HAIRCUT & SHAVE MENU</h2>
+                <p>Setiap layanan sudah termasuk handuk hangat, pijat kepala ringan, dan aplikasi pomade premium.</p>
+            </div>
+
+            <div class="price-list-container">
+                <div class="price-item">
+                    <div class="price-row">
+                        <span class="item-name">The Premium Haircut</span>
+                        <span class="item-line"></span>
+                        <span class="item-cost">Rp 90.000</span>
+                    </div>
+                    <p class="item-desc">Potongan rambut kustom disesuaikan bentuk wajah, keramas, tonic, dan penataan gaya.</p>
+                </div>
+
+                <div class="price-item">
+                    <div class="price-row">
+                        <span class="item-name">Royal Hot Towel Shave</span>
+                        <span class="item-line"></span>
+                        <span class="item-cost">Rp 65.000</span>
+                    </div>
+                    <p class="item-desc">Cukur jenggot klasik menggunakan pisau lurus (*straight razor*), handuk hangat, dan krim pelindung kulit.</p>
+                </div>
+
+                <div class="price-item">
+                    <div class="price-row">
+                        <span class="item-name">Gentleman's Grooming Paket</span>
+                        <span class="item-line"></span>
+                        <span class="item-cost">Rp 140.000</span>
+                    </div>
+                    <p class="item-desc">Kombinasi potongan rambut premium, cukur kumis/jenggot, serta masker wajah hitam anti-komedo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- KATALOG BARANG/POMADE SECTION (Layout Showcase Horizontal) -->
+        <section id="produk-pomade" class="shop-showcase-section">
+            <div class="block-title">
+                <h2>BARBERBACK PRODUCT STORE</h2>
+                <p>Gunakan produk perawatan terbaik yang kami pakai di toko untuk menjaga performa ketajaman rambut Anda di rumah.</p>
+            </div>
+
+            <div class="showcase-flex">
+                <!-- Produk 1 -->
+                <div class="showcase-box">
+                    <div class="image-frame">
+                        <img src="abdul1.jpg.jpeg" alt="Oil Based Pomade">
+                    </div>
+                    <div class="showcase-detail">
+                        <h3>Heavy Hold Oil Pomade</h3>
+                        <span class="shop-price">Rp 120.000</span>
+                        <a href="https://wa.me" target="_blank" class="btn-shop-action">Order via WA</a>
+                    </div>
+                </div>
+
+                <!-- Produk 2 -->
+                <div class="showcase-box">
+                    <div class="image-frame">
+                        <img src="abdul3.jpg.jpeg" alt="Beard Oil">
+                    </div>
+                    <div class="showcase-detail">
+                        <h3>Sandalwood Beard Oil</h3>
+                        <span class="shop-price">Rp 95.000</span>
+                        <a href="https://wa.me" target="_blank" class="btn-shop-action">Order via WA</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BOOKING / RESERVASI CHAIR SECTION -->
+        <section id="reservasi" class="barber-booking">
+            <div class="booking-grid-split">
+                <div class="booking-visual-text">
+                    <h2>READY FOR A SHARP LOOK?</h2>
+                    <p>Pilih jam terbaik Anda agar tidak perlu mengantre lama di ruang tunggu salon.</p>
+                    <div class="barber-hours">
+                        <p><strong>Open Daily:</strong> 10.00 AM - 09.00 PM</p>
+                        <p><strong>Location:</strong>Kwandang, Gorontalo Utara</p>
+                    </div>
+                </div>
+                
+                <div class="form-wrapper-dark">
+                    <form class="barber-form">
+                        <div class="input-block">
+                            <input type="text" placeholder="ABD. TALIB DATAU" required>
+                        </div>
+                        <div class="input-block">
+                            <input type="tel" placeholder="NOMOR WHATSAPP (0831-1661-7041)" required>
+                        </div>
+                        <div class="input-row-split">
+                            <input type="date" required>
+                            <select required>
+                                <option value="" disabled selected>PILIH KAPSTER/BARBER</option>
+                                <option value="abdul">Abdul (Master Barber)</option>
+                                <option value="raka">Raka (Senior Barber)</option>
+                                <option value="fian">Fian (Hair Artist)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-submit-barber">BOOK MY CHAIR</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER BARBER -->
+        <footer class="barber-footer">
+            <p>&copy; 2026 AbdulBarberShop. All Rights Reserved. Crafted for True Gentlemen.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

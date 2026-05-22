@@ -1,0 +1,413 @@
+/* RESET & VARIABLE DEFINITION */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+}
+
+:root {
+    --navy-dark: #0B132B;       /* Warna Utama: Hitam Navy Pekat */
+    --navy-light: #1C2541;      /* Navy Sekunder */
+    --brown-saddle: #8B5A2B;    /* Warna Aksen: Cokelat Klasik */
+    --brown-leather: #A0522D;   /* Cokelat Hover */
+    --soft-gray: #E0E4E8;       /* Teks Kontras Terang */
+    --pure-white: #FFFFFF;
+    --text-muted: #6C7A89;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--navy-dark);
+    color: var(--soft-gray);
+    display: flex; /* Untuk memisahkan navigasi samping dengan konten utama */
+}
+
+/* SIDEBAR NAVIGATION LAYOUT (TOTAL BERBEDA DENGAN NAV ATAS) */
+.sidebar-nav {
+    width: 260px;
+    height: 100vh;
+    background-color: #050A18; /* Lebih pekat dari navy-dark */
+    position: fixed;
+    left: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 40px 30px;
+    border-right: 1px solid rgba(139, 90, 43, 0.2); /* Garis batas cokelat tipis */
+    z-index: 100;
+}
+
+.brand-logo h2 {
+    font-family: 'Antonio', sans-serif;
+    font-size: 40px;
+    letter-spacing: 2px;
+    color: var(--pure-white);
+    line-height: 0.9;
+}
+
+.brand-logo span {
+    font-family: 'Oswald', sans-serif;
+    font-size: 16px;
+    color: var(--brown-saddle);
+    letter-spacing: 4px;
+}
+
+.menu-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.menu-item {
+    font-family: 'Oswald', sans-serif;
+    font-size: 18px;
+    color: var(--soft-gray);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.menu-item:hover, .menu-item.active {
+    color: var(--brown-saddle);
+    padding-left: 10px;
+}
+
+.sidebar-footer p {
+    font-size: 12px;
+    color: var(--text-muted);
+    letter-spacing: 2px;
+}
+
+/* MAIN CONTENT WRAPPER */
+.main-wrapper {
+    margin-left: 260px; /* Memberi ruang agar tidak tertutup sidebar */
+    width: calc(100% - 260px);
+}
+
+/* HERO SECTION INDUSTRIAL */
+.barber-hero {
+    height: 100vh;
+    background: linear-gradient(rgba(11, 19, 43, 0.8), rgba(11, 19, 43, 0.9)), 
+                url('https://unsplash.com') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    position: relative;
+}
+
+.hero-inner-content {
+    max-width: 750px;
+    position: relative;
+    z-index: 2;
+}
+
+.sub-headline {
+    font-family: 'Oswald', sans-serif;
+    color: var(--brown-saddle);
+    letter-spacing: 3px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.main-headline {
+    font-family: 'Antonio', sans-serif;
+    font-size: 72px;
+    font-weight: 700;
+    color: var(--pure-white);
+    line-height: 1.05;
+    margin-bottom: 25px;
+    letter-spacing: -1px;
+}
+
+.hero-lead {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #BAC2CC;
+    margin-bottom: 40px;
+}
+
+.cta-button-brown {
+    font-family: 'Oswald', sans-serif;
+    padding: 16px 40px;
+    background-color: var(--brown-saddle);
+    color: var(--pure-white);
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-radius: 0px; /* Kotak tegas tanpa melengkung */
+    transition: background 0.3s;
+}
+
+.cta-button-brown:hover {
+    background-color: var(--brown-leather);
+}
+
+/* LIST HARGA LAYANAN MINIMALIS (BUKAN MODEL KARTU) */
+.services-list-section {
+    padding: 100px 10%;
+    background-color: var(--navy-light);
+}
+
+.block-title {
+    margin-bottom: 60px;
+}
+
+.block-title h2 {
+    font-family: 'Antonio', sans-serif;
+    font-size: 42px;
+    color: var(--pure-white);
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.block-title p {
+    color: var(--brown-saddle);
+    font-size: 14px;
+}
+
+.price-list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.price-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.item-name {
+    font-family: 'Oswald', sans-serif;
+    font-size: 22px;
+    color: var(--pure-white);
+    text-transform: uppercase;
+}
+
+.item-line {
+    flex: 1;
+    height: 1px;
+    border-bottom: 1px dashed rgba(139, 90, 43, 0.4);
+    margin: 0 20px;
+}
+
+.item-cost {
+    font-family: 'Oswald', sans-serif;
+    font-size: 22px;
+    color: var(--brown-saddle);
+    font-weight: 700;
+}
+
+.item-desc {
+    font-size: 13px;
+    color: #9AA4B0;
+    max-width: 600px;
+}
+
+/* SHOWCASE BARANG/POMADE (HORIZONTAL SLIDE STYLE) */
+.shop-showcase-section {
+    padding: 100px 10%;
+    background-color: var(--navy-dark);
+}
+
+.showcase-flex {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.showcase-box {
+    flex: 1;
+    min-width: 300px;
+    background-color: var(--navy-light);
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.image-frame {
+    height: 300px;
+    overflow: hidden;
+}
+
+.image-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.showcase-box:hover .image-frame img {
+    transform: scale(1.05);
+}
+
+.showcase-detail {
+    padding: 25px;
+    text-align: center;
+}
+
+.showcase-detail h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    color: var(--pure-white);
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.shop-price {
+    display: block;
+    color: var(--brown-saddle);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.btn-shop-action {
+    display: inline-block;
+    padding: 10px 30px;
+    border: 1px solid var(--brown-saddle);
+    color: var(--brown-saddle);
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.btn-shop-action:hover {
+    background-color: var(--brown-saddle);
+    color: var(--pure-white);
+}
+
+/* RESERVASI FORM SECTION SPLIT ELEMENT */
+.barber-booking {
+    padding: 100px 10%;
+    background-color: #050A18;
+}
+
+.booking-grid-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.booking-visual-text h2 {
+    font-family: 'Antonio', sans-serif;
+    font-size: 46px;
+    color: var(--pure-white);
+    margin-bottom: 20px;
+}
+
+.booking-visual-text p {
+    color: #BAC2CC;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.barber-hours p {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.barber-hours strong {
+    color: var(--brown-saddle);
+}
+
+/* FORMULIR TEGAS & GELAP */
+.form-wrapper-dark {
+    background-color: var(--navy-dark);
+    padding: 40px;
+    border: 2px solid var(--brown-saddle); /* Frame tegas cokelat */
+}
+
+.barber-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.barber-form input, .barber-form select {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--navy-light);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: var(--pure-white);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.barber-form input:focus, .barber-form select:focus {
+    border-color: var(--brown-saddle);
+}
+
+.input-row-split {
+    display: flex;
+    gap: 20px;
+}
+
+.btn-submit-barber {
+    width: 100%;
+    padding: 16px;
+    background-color: var(--brown-saddle);
+    border: none;
+    color: var(--pure-white);
+    font-family: 'Oswald', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-submit-barber:hover {
+    background-color: var(--brown-leather);
+}
+
+/* FOOTER */
+.barber-footer {
+    padding: 40px 10%;
+    background-color: var(--navy-dark);
+    border-top: 1px solid rgba(255,255,255,0.05);
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+/* RESPONSIVE LAYOUT UNTUK LAYAR HANDPHONE */
+@media (max-width: 992px) {
+    body {
+        flex-direction: column;
+    }
+    .sidebar-nav {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 25px;
+    }
+    .menu-container {
+        flex-direction: row;
+        justify-content: space-between;
+        margin-top: 20px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .main-wrapper {
+        margin-left: 0;
+        width: 100%;
+    }
+    .main-headline {
+        font-size: 50px;
+    }
+    .booking-grid-split {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
